@@ -8,7 +8,7 @@
 
 ---
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,typescript,react,mongo,postgresql,nodejs,express,nextjs,tailwind,git)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,cs,cpp,python,react,mongo,postgresql,nodejs,express,nextjs,tailwind,unity,git)](https://skillicons.dev)
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=isaac-lal&theme=transparent&hide_border=true)](https://github.com/isaac-lal/github-stats-extended)
 
